@@ -10,7 +10,7 @@ import NotFound from "./components/NotFound";
 
 const App = () => {
   return (
-    <div className="bg-[#020617] h-screen w-screen text-white ">
+    <div className="bg-[#020617] min-h-screen w-full overflow-x-hidden text-white ">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />

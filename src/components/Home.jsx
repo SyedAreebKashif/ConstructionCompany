@@ -2,10 +2,10 @@ import React from "react";
 import constructionHero from "../assets/images/constructionHero.jpg";
 const Home = () => {
   return (
-    <div className="flex h-screen w-screen">
-      <div className="flex w-1/2 flex-col justify-center bg-[#020617] px-20 text-white">
+    <div className="flex min-h-screen w-full flex-col md:flex-row">
+      <div className="flex w-full flex-col justify-center bg-[#020617] px-6 py-16 text-white sm:px-10 md:w-1/2 md:px-10 lg:px-20">
         <p className=" text-orange-500 font-semibold">BUILDING THE FUTURE</p>
-        <h1 className="text-6xl font-bold">
+        <h1 className="text-4xl font-bold sm:text-5xl md:text-6xl">
           We Build Your
           <br />
           Dreams
@@ -18,7 +18,7 @@ const Home = () => {
           Get a Quote
         </button>
       </div>
-      <div className="w-1/2">
+      <div className="h-72 w-full sm:h-96 md:h-auto md:w-1/2">
         <img
           src={constructionHero}
           alt="Construction"

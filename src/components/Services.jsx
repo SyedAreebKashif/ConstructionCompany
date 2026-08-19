@@ -33,25 +33,24 @@ const Services = () => {
         "We manage construction projects from planning to completion, ensuring quality, efficiency, and timely delivery.",
     },
   ];
+
   return (
-    <div className="h-screen w-screen bg-[#020617]">
-      <h1 className="mt-5 flex justify-center text-3xl font-bold underline">
+    <div className="min-h-screen w-full bg-[#020617] px-4 py-8 sm:px-6 md:px-10">
+      <h1 className="flex justify-center text-2xl font-bold underline sm:text-3xl">
         Our Services
       </h1>
 
-      <br />
-
-      <p className="flex justify-center px-20 font-extralight text-gray-300">
+      <p className="mx-auto mt-4 max-w-2xl text-center text-sm font-extralight leading-6 text-gray-300 sm:text-base">
         We provide complete construction solutions tailored to meet your
         residential and commercial needs.
       </p>
 
-      <div className="mt-10 flex gap-5 px-10">
+      <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((service, index) => (
-          <div key={index} className="h-auto w-auto flex-wrap border-2 p-4">
+          <div key={index} className="rounded-lg border-2 border-gray-700 p-5">
             <h2 className="text-xl font-bold text-white">{service.title}</h2>
 
-            <p className="text-gray-300">{service.description}</p>
+            <p className="mt-3 text-gray-300">{service.description}</p>
           </div>
         ))}
       </div>
