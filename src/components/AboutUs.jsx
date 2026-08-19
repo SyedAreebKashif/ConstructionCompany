@@ -4,7 +4,7 @@ const AboutUs = () => {
   return (
     <div className="flex min-h-screen flex-col bg-[#020617] md:flex-row">
       <div className="flex w-full flex-col md:w-1/2">
-        <h1 className=" mt-8 text-3xl underline font-bold underline sm:mt-10 flex justify-center">
+        <h1 className=" mt-8 text-3xl underline font-bold  sm:mt-10 flex justify-center">
           About Us
         </h1>
         <p className="mt-8 px-6 pb-10 text-sm leading-7 sm:px-10 sm:text-base md:mt-10 ">
